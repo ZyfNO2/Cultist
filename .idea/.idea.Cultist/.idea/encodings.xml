@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding" addBOMForNewFiles="with BOM under Windows, with no BOM otherwise">
+    <file url="file://$PROJECT_DIR$/Assets/Script/Architecture/ProjectWinterArchitecture.cs" charset="GB18030" />
+    <file url="file://$PROJECT_DIR$/Assets/Script/Aspect/AbstractAspect.cs" charset="GB18030" />
+    <file url="file://$PROJECT_DIR$/Assets/Script/Core/GameCore.cs" charset="GB18030" />
+    <file url="file://$PROJECT_DIR$/Assets/Script/DataBase/AspectDataBase.cs" charset="GB18030" />
+    <file url="file://$PROJECT_DIR$/Assets/Script/DataBase/RecipeDataBase.cs" charset="GB18030" />
+    <file url="file://$PROJECT_DIR$/Assets/Script/Model/ResourceModel.cs" charset="GB18030" />
+    <file url="file://$PROJECT_DIR$/Assets/Script/PreScene/AsyncSceneLoader.cs" charset="GB18030" />
+    <file url="PROJECT" charset="GB18030" />
+  </component>
+</project>
